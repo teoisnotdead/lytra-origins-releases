@@ -2,6 +2,26 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.3.15 · 2026-12-10
+
+**EN**
+- **Working again after the game's December patch.** The patch changed how the game keeps hands,
+  decks and cards, and the overlay lost your hand, both deck counters, your opponent's revealed
+  cards and both players' lives. All of them are back: your hand is the one on your screen, your
+  deck's contents are your list less every card that left it, and your opponent's cards are the
+  ones the game has shown face up.
+- **No more *Discarded* counter.** The game no longer says which cards were thrown from the hand,
+  so a discarded card now counts as destroyed, in both panels.
+
+**ES**
+- **Vuelve a funcionar tras el parche de diciembre del juego.** El parche cambió cómo guarda el
+  juego las manos, los mazos y las cartas, y el overlay perdió tu mano, los dos contadores del
+  mazo, las cartas reveladas de tu oponente y las vidas de los dos. Todo eso volvió: tu mano es la
+  que ves en pantalla, lo que queda en tu mazo es tu lista menos cada carta que salió de él, y las
+  cartas de tu oponente son las que el juego ya mostró boca arriba.
+- **Sin el contador de *Descartadas*.** El juego ya no dice qué cartas salieron de la mano, así
+  que una carta descartada ahora cuenta como destruida, en los dos paneles.
+
 ## 0.3.14 · 2026-11-25
 
 **EN**
