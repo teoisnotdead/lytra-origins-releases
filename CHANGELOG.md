@@ -2,6 +2,18 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.3.16 · 2026-12-11
+
+**EN**
+- **Card pictures show up again in the stats dashboard.** A dashboard opened while the app was
+  still preparing the game's art, at launch or after a game patch, stayed without pictures until
+  reloaded. It now fills them in by itself as soon as they are ready.
+
+**ES**
+- **Vuelven las imágenes de las cartas al dashboard de estadísticas.** Un dashboard abierto
+  mientras la app todavía preparaba el arte del juego, al arrancar o después de un parche del
+  juego, se quedaba sin imágenes hasta recargarlo. Ahora las pone solo en cuanto están listas.
+
 ## 0.3.15 · 2026-12-10
 
 **EN**
