@@ -50,6 +50,10 @@ Ranked matches: your deck, the result and what your opponent showed, never a nam
 It tells you before anything goes, and one click in the tray or the dashboard's Profile page turns
 it off; in the EU, the EEA and the UK it stays off until you say yes. No account, no sign-in.
 
+**Saw something wrong?** *Send a bug report* in the tray, or the dashboard's Reports page, sends
+what the overlay showed and what the app read of the match, privately, and gives you a code to
+post on [the Discord](https://discord.gg/QNSTW2PNqF). Only when you click it.
+
 ## Installing
 
 Run the `-setup.exe`. It installs for your Windows user only and needs no administrator.
@@ -128,6 +132,10 @@ comunidad** de tus partidas ranked: tu mazo, el resultado y lo que mostró tu ri
 ni una cuenta. Te avisa antes de enviar nada, y un clic en la bandeja o en la página Perfil del
 dashboard lo desactiva; en la UE, el EEE y el Reino Unido queda desactivado hasta que digas que sí.
 Sin cuenta, sin iniciar sesión.
+
+**¿Viste algo mal?** *Enviar reporte de bug* en la bandeja, o la página Reportes del dashboard,
+envía en privado lo que mostraba el overlay y lo que la app leyó de la partida, y te da un código
+para publicar en [el Discord](https://discord.gg/QNSTW2PNqF). Solo cuando haces clic.
 
 ## Instalar
 

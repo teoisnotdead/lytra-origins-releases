@@ -2,6 +2,27 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.3.17 · 2026-12-11
+
+**EN**
+- **Send a bug report.** Saw the overlay get something wrong? Right after, pick *Send a bug report*
+  in the tray icon's menu, or open *Reports* in the stats dashboard and say what went wrong. It
+  reaches the author of Lytra privately and gives you a code: post it on the Discord with what
+  you saw. It carries what the app read of this match and the one before (only what the game
+  showed you, never your opponent's hand or deck), your panel settings, your last 5 matches and
+  the app's and the game's logs. If it cannot be sent, it is saved on your Desktop and the
+  *Reports* page sends it again. When a version fixes it, the page says so.
+
+**ES**
+- **Enviar un reporte de bug.** ¿El overlay mostró algo mal? Justo después, elige *Enviar reporte
+  de bug* en el menú del icono de la bandeja, o abre *Reportes* en el dashboard de estadísticas y
+  cuenta qué salió mal. Llega en privado al autor de Lytra y te da un código: publícalo en el
+  Discord con lo que viste. Lleva lo que la app leyó de esta partida y de la anterior (solo lo
+  que el juego te mostró, nunca la mano ni el mazo de tu rival), los ajustes de tus paneles, tus
+  últimas 5 partidas y el registro de la app y el del juego. Si no se puede enviar, queda en tu
+  Escritorio y la página *Reportes* lo envía de nuevo. Cuando una versión lo arregla, la página
+  lo dice.
+
 ## 0.3.16 · 2026-12-11
 
 **EN**
