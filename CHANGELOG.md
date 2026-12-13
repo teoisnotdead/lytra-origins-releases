@@ -2,6 +2,24 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.3.18 · 2026-12-12
+
+**EN**
+- **Matches missing from your history.** Some matches were never saved, above all on PCs where
+  looking for a match takes long. The app could miss how a match ended while it looked for
+  the next one, and after a match the game called off it stopped following new ones until it was
+  restarted. It now reads each match to its end while it looks for the next, and looks for it
+  with far less work. Matches already missed cannot be recovered. Reports LYO-J2XTPA and
+  LYO-956F35.
+
+**ES**
+- **Partidas que faltaban en tu historial.** Algunas partidas no se guardaban, sobre todo en PC
+  donde buscar una partida tarda mucho. La app podía perderse el final de una partida mientras
+  buscaba la siguiente, y después de una partida anulada por el juego dejaba de seguir las nuevas
+  hasta reiniciarla. Ahora lee cada partida hasta el final mientras busca la siguiente, y la busca
+  con mucho menos trabajo. Las partidas que ya se perdieron no se pueden recuperar. Reportes
+  LYO-J2XTPA y LYO-956F35.
+
 ## 0.3.17 · 2026-12-11
 
 **EN**
