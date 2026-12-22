@@ -2,6 +2,18 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.3.19 · 2026-12-22
+
+**EN**
+- **The numbers are back in the card texts.** Since the game's v0.9.1, some cards and locations
+  showed `{DescriptionDamage}` and the like where their number goes. They show the number again,
+  in English and in Spanish.
+
+**ES**
+- **Vuelven los números a los textos de las cartas.** Desde la v0.9.1 del juego, algunas cartas y
+  ubicaciones mostraban `{DescriptionDamage}` y similares donde va su número. Ahora vuelven a
+  mostrar el número, en inglés y en español.
+
 ## 0.3.18 · 2026-12-12
 
 **EN**
