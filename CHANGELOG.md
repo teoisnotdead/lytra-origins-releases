@@ -2,6 +2,51 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.3.20 · 2026-12-30
+
+**EN**
+- **A card you discarded no longer counts as played.** Since the game's update of December 10, your
+  history could show a discarded card as one you played. New matches tell them apart. The ones
+  saved between that day and this version may still have some, and those cannot be corrected.
+- **What cannot be read is no longer shown as a 0.** When the game does not let the app read
+  something, the overlay leaves it unknown instead of showing a 0 or one card too few.
+- **Your deck and its odds.** The odds now count the cards shuffled into your deck during the match,
+  and a card that transforms or changes sides no longer throws off the copies you have left.
+- **Round by round keeps the characters that died early.** One that died as the combat began could be
+  missing from that round's board.
+- **Fewer matches lost.** Closing or updating the app right after a match no longer loses it, and one
+  that could not be saved is tried again. If you open the app mid-match, the cards you had already
+  played are kept too.
+- **Bug reports no longer carry your opponents' names.** A report from an earlier version still
+  waiting on your Desktop has them, so it can no longer be sent: send a new one.
+- **Card pictures in the stats dashboard.** A page opened while the app was still preparing them could
+  stay without some.
+
+Your history is updated the first time you open this version, and earlier versions can no longer
+open it.
+
+**ES**
+- **Una carta que descartaste ya no cuenta como jugada.** Desde la actualización del juego del 10 de
+  diciembre, tu historial podía mostrar una carta descartada como jugada. Las partidas nuevas las
+  distinguen. Las guardadas entre ese día y esta versión pueden tener alguna, y no se pueden corregir.
+- **Lo que no se puede leer ya no sale como un 0.** Cuando el juego no deja que la app lea algo, el
+  overlay lo deja como desconocido en vez de mostrar un 0 o una carta de menos.
+- **Tu mazo y sus probabilidades.** Las probabilidades ya cuentan las cartas que se barajan en tu mazo
+  durante la partida, y una carta que se transforma o cambia de lado ya no descuadra las copias que
+  te quedan.
+- **El ronda a ronda conserva a los personajes que murieron pronto.** Uno que moría al empezar el
+  combate podía faltar en el tablero de esa ronda.
+- **Menos partidas perdidas.** Cerrar o actualizar la app justo después de una partida ya no la pierde,
+  y una que no se pudo guardar se intenta de nuevo. Si abres la app a mitad de partida, también se
+  guardan las cartas que ya habías jugado.
+- **Los reportes de bug ya no llevan el nombre de tus rivales.** Uno de una versión anterior que siga
+  en tu Escritorio sí los lleva, así que ya no se puede enviar: envía uno nuevo.
+- **Imágenes de las cartas en el dashboard de estadísticas.** Una página abierta mientras la app aún
+  las preparaba podía quedarse sin algunas.
+
+Tu historial se actualiza la primera vez que abres esta versión, y las versiones anteriores ya no
+pueden abrirlo.
+
 ## 0.3.19 · 2026-12-22
 
 **EN**
